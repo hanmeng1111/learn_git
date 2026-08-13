@@ -1,0 +1,43 @@
+# ============ Python ============
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+*.sqlite
+*.sqlite3
+*.db
+
+# ============ Node / Frontend ============
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-store/
+# Monaco editor local assets (copied from node_modules at runtime, not source)
+frontend/public/monaco-editor/
+
+# ============ Secrets / Environment ============
+.env
+.env.*
+!backend/.env.example
+
+# ============ Logs ============
+*.log
+backend/backend.log
+
+# ============ OS / Editor ============
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ============ Python caches / tests ============
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ============ Misc ============
+*.tmp
+*.bak
